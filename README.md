@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Suraj Kori
 
-<!--
-**thesurajkori/thesurajkori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build open-source tools for real-estate sales teams and write about marketing, GTM and AI.
 
-Here are some ideas to get you started:
+## Currently building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[EstateFlow CRM](https://github.com/thesurajkori/estateflow-crm)** — an open-source CRM for Indian developers, brokerages and channel partners: portal lead capture, site visits, bookings, construction-linked payment plans, WhatsApp follow-ups and commissions. Generic CRMs ignore this workflow; EstateFlow is built for it. Issues and pull requests welcome.
+
+## Writing
+
+- Substack: [Pipeline, Not Posts](https://thesurajkori.substack.com) — marketing, GTM and AI for startups and founders
+- LinkedIn: [linkedin.com/in/thesurajkori](https://www.linkedin.com/in/thesurajkori/)
+- X: [@theSurajkori](https://x.com/theSurajkori)
+
+Based in Mumbai, India.
